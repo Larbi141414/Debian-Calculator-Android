@@ -1,5 +1,5 @@
 [app]
-title = Debian Calculator
+title = LARBI Calculator
 package.name = debiancalculator
 package.domain = org.debiancalculator
 source.dir = .
@@ -11,6 +11,7 @@ fullscreen = 0
 android.minapi = 24
 android.api = 35
 android.archs = arm64-v8a, armeabi-v7a
+p4a.branch = develop
 android.accept_sdk_license = True
 android.permissions =
 
